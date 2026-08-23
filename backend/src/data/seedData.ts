@@ -1,0 +1,121 @@
+// Mock seed data for Gujarat mandi prices and platform entities
+
+export const MANDI_PRICES = [
+  // Cotton prices (per quintal in INR)
+  { commodity: "cotton", district: "Rajkot", date: "2025-08-20", price: 6450, arrivals_quintals: 1240 },
+  { commodity: "cotton", district: "Rajkot", date: "2025-08-19", price: 6420, arrivals_quintals: 980 },
+  { commodity: "cotton", district: "Rajkot", date: "2025-08-18", price: 6380, arrivals_quintals: 1120 },
+  { commodity: "cotton", district: "Rajkot", date: "2025-08-17", price: 6350, arrivals_quintals: 1350 },
+  { commodity: "cotton", district: "Gondal", date: "2025-08-20", price: 6480, arrivals_quintals: 860 },
+  { commodity: "cotton", district: "Gondal", date: "2025-08-19", price: 6440, arrivals_quintals: 720 },
+  { commodity: "cotton", district: "Morbi", date: "2025-08-20", price: 6510, arrivals_quintals: 540 },
+  { commodity: "cotton", district: "Surendranagar", date: "2025-08-20", price: 6420, arrivals_quintals: 1890 },
+  { commodity: "cotton", district: "Amreli", date: "2025-08-20", price: 6390, arrivals_quintals: 670 },
+  // Groundnut prices
+  { commodity: "groundnut", district: "Rajkot", date: "2025-08-20", price: 5800, arrivals_quintals: 2340 },
+  { commodity: "groundnut", district: "Rajkot", date: "2025-08-19", price: 5750, arrivals_quintals: 2100 },
+  { commodity: "groundnut", district: "Junagadh", date: "2025-08-20", price: 5850, arrivals_quintals: 3120 },
+  { commodity: "groundnut", district: "Junagadh", date: "2025-08-19", price: 5820, arrivals_quintals: 2980 },
+  { commodity: "groundnut", district: "Amreli", date: "2025-08-20", price: 5780, arrivals_quintals: 1870 },
+  { commodity: "groundnut", district: "Bhavnagar", date: "2025-08-20", price: 5810, arrivals_quintals: 1430 },
+];
+
+export const FARMERS = [
+  {
+    id: "F001",
+    name: "Rameshbhai Patel",
+    mobile: "9876543210",
+    district: "Rajkot",
+    village: "Kotda Sangani",
+    land_acres: 8.5,
+    primary_commodity: "cotton",
+    secondary_commodity: "groundnut",
+    registered_since: "2023-04-01",
+  },
+  {
+    id: "F002",
+    name: "Kamlaben Gajjar",
+    mobile: "9988776655",
+    district: "Junagadh",
+    village: "Keshod",
+    land_acres: 5.2,
+    primary_commodity: "groundnut",
+    secondary_commodity: null,
+    registered_since: "2023-08-15",
+  },
+  {
+    id: "F003",
+    name: "Bhaveshbhai Solanki",
+    mobile: "9123456789",
+    district: "Surendranagar",
+    village: "Wadhwan",
+    land_acres: 12,
+    primary_commodity: "cotton",
+    secondary_commodity: "groundnut",
+    registered_since: "2024-01-10",
+  },
+];
+
+export const BUYERS = [
+  {
+    id: "B001",
+    name: "Amul Agro Traders",
+    district: "Rajkot",
+    commodities: ["cotton", "groundnut"],
+    grades_accepted: ["A", "B", "C"],
+    payment_terms: ["immediate", "7_days"],
+    min_quantity_quintals: 10,
+    max_quantity_quintals: 500,
+    verified: true,
+    rating: 4.8,
+    contact: "+91-9876543210",
+    email: "procurement@amulagro.in",
+  },
+  {
+    id: "B002",
+    name: "Gujarat Cotton Corporation",
+    district: "Gondal",
+    commodities: ["cotton"],
+    grades_accepted: ["A", "B"],
+    payment_terms: ["7_days", "30_days"],
+    min_quantity_quintals: 50,
+    max_quantity_quintals: 5000,
+    verified: true,
+    rating: 4.6,
+    contact: "+91-9988776655",
+    email: "buy@gujcotton.gov.in",
+  },
+  {
+    id: "B003",
+    name: "Saurashtra Groundnut Oil Mills",
+    district: "Junagadh",
+    commodities: ["groundnut"],
+    grades_accepted: ["A", "B", "C"],
+    payment_terms: ["immediate"],
+    min_quantity_quintals: 20,
+    max_quantity_quintals: 2000,
+    verified: true,
+    rating: 4.5,
+    contact: "+91-9123456789",
+    email: "purchase@sgom.co.in",
+  },
+  {
+    id: "B004",
+    name: "Saurashtra Agri Links",
+    district: "Morbi",
+    commodities: ["cotton", "groundnut"],
+    grades_accepted: ["A"],
+    payment_terms: ["immediate", "7_days"],
+    min_quantity_quintals: 5,
+    max_quantity_quintals: 300,
+    verified: true,
+    rating: 4.4,
+    contact: "+91-9900112233",
+    email: "connect@sagrink.com",
+  },
+];
+
+export const MSP = {
+  cotton: { kharif_2024: 7121, kharif_2025: 7521 }, // per quintal
+  groundnut: { kharif_2024: 6783, kharif_2025: 7183 },
+};

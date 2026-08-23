@@ -1,0 +1,20 @@
+{
+  "name": "cotton-groundnut-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Cotton & Groundnut Market Linkage Platform – IBM Hackathon Challenge 13",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix mcp-server && npm install --prefix frontend",
+    "build:backend": "npm run build --prefix backend",
+    "build:mcp": "npm run build --prefix mcp-server",
+    "build:frontend": "npm run build --prefix frontend",
+    "build:all": "npm run build:backend && npm run build:mcp && npm run build:frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend"
+  },
+  "workspaces": [
+    "backend",
+    "mcp-server",
+    "frontend"
+  ]
+}
